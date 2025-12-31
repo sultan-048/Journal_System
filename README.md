@@ -14,13 +14,13 @@ g. TinyMCE rich text editor
 
 ## Repository layout (important files)
 
-a. `Program.cs` — app startup, DI, services, routing and seeding invocation  
-b. `Journal System.csproj` — project configuration  
-c. `Data/AppDbContext.cs` — EF Core DbContext (contains DbSet<Post>, DbSet<Category>, DbSet<Comment> etc.)  
-d. `Data/DatabaseSeeder.cs` — seeds roles and default users  
-e. `Controllers/` — MVC controllers; e.g. `PostController`, `AuthController`  
-f. `Views/` — Razor views for pages (`Views/Post/Index.cshtml`, `Views/Post/Create.cshtml`, etc.)  
-g. `wwwroot/` — static assets (CSS, JS, images, lib)
+a. `Program.cs` ï¿½ app startup, DI, services, routing and seeding invocation  
+b. `Journal System.csproj` ï¿½ project configuration  
+c. `Data/AppDbContext.cs` ï¿½ EF Core DbContext (contains DbSet<Post>, DbSet<Category>, DbSet<Comment> etc.)  
+d. `Data/DatabaseSeeder.cs` ï¿½ seeds roles and default users  
+e. `Controllers/` ï¿½ MVC controllers; e.g. `PostController`, `AuthController`  
+f. `Views/` ï¿½ Razor views for pages (`Views/Post/Index.cshtml`, `Views/Post/Create.cshtml`, etc.)  
+g. `wwwroot/` ï¿½ static assets (CSS, JS, images, lib)
 
 ## Quick start (development)
 
