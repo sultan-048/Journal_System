@@ -1,0 +1,245 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container position-relative">
+        <!-- Floating decorative elements -->
+        <div class="floating">
+            <svg width="60" height="60" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                <path d="M30 50 Q50 30 70 50 Q50 70 30 50" fill="none" stroke="white" stroke-width="3" />
+            </svg>
+        </div>
+        <div class="floating">
+            <svg width="80" height="80" viewBox="0 0 100 100">
+                <rect x="20" y="20" width="60" height="60" rx="15" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                <circle cx="50" cy="50" r="15" fill="white" opacity="0.3" />
+            </svg>
+        </div>
+        <div class="floating">
+            <svg width="50" height="50" viewBox="0 0 100 100">
+                <path d="M50 20 L65 45 L90 50 L65 55 L50 80 L35 55 L10 50 L35 45 Z" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2" />
+            </svg>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 data-aos="fade-up" data-aos-duration="1000">Article Forge</h1>
+                <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                    Ignite your ideas. Discover amazing stories, insights, and creativity from writers around the world.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+                    <a href="#featured" class="btn btn-primary-custom">Explore Articles</a>
+                    <a href="#write" class="btn btn-secondary-custom">Start Writing</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Categories Section -->
+<section id="categories" class="category-grid">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Explore Categories</h2>
+            <p>Find the perfect content that sparks your curiosity and fuels your passion</p>
+        </div>
+        <div class="row g-4">
+            <!-- Technology -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94 0 .31.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.03-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Technology</h3>
+                    <p class="category-desc">Tech trends, coding tutorials, AI, and digital innovation</p>
+                    <button class="article-count">42 Articles</button>
+                </div>
+            </div>
+
+            <!-- Lifestyle -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Lifestyle</h3>
+                    <p class="category-desc">Wellness, personal growth, habits, and life balance</p>
+                    <button class="article-count">38 Articles</button>
+                </div>
+            </div>
+
+            <!-- Business -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Business</h3>
+                    <p class="category-desc">Entrepreneurship, marketing, finance, and leadership</p>
+                    <button class="article-count">31 Articles</button>
+                </div>
+            </div>
+
+            <!-- Travel -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Travel</h3>
+                    <p class="category-desc">Adventure guides, hidden gems, and travel stories</p>
+                    <button class="article-count">27 Articles</button>
+                </div>
+            </div>
+
+            <!-- Food -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="500">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 6h8c0-2.21-1.79-4-4-4s-4 1.79-4 4zm12 8c0 2.21-1.79 4-4 4H8c-2.21 0-4-1.79-4-4V8h16v6z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Food</h3>
+                    <p class="category-desc">Recipes, culinary adventures, and food culture</p>
+                    <button class="article-count">35 Articles</button>
+                </div>
+            </div>
+
+            <!-- Health -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Health</h3>
+                    <p class="category-desc">Fitness, nutrition, mental health, and wellness</p>
+                    <button class="article-count">30 Articles</button>
+                </div>
+            </div>
+
+            <!-- Entertainment -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="700">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3v1h-1v5c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2V5H4V3h8zm5 0v1h-1v5c0 1.1-.9 2-2 2h-2c-1.1 0-2-.9-2-2V5h-1V3h8z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Entertainment</h3>
+                    <p class="category-desc">Movies, music, pop culture, and celebrity news</p>
+                    <button class="article-count">33 Articles</button>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="800">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z" />
+                        </svg>
+                    </div>
+                    <h3 class="category-name">Education</h3>
+                    <p class="category-desc">Learning resources, tutorials, and study tips</p>
+                    <button class="article-count">25 Articles</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Write Section -->
+<section id="write" class="write-section container-fluid">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="write-content" data-aos="fade-right">
+                    <h2>Ready to Share Your Story?</h2>
+                    <p>Join thousands of passionate writers sharing their knowledge, experiences, and unique perspectives with the world.</p>
+                    <a href="#" class="btn btn-write-large">
+                        Start Writing Today
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="text-center">
+                    <svg width="400" height="300" viewBox="0 0 400 300" class="img-fluid">
+                        <defs>
+                            <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#EC4899" />
+                                <stop offset="100%" stop-color="#F59E0B" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="50" y="80" width="300" height="180" rx="20" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+                        <circle cx="200" cy="150" r="40" fill="white" opacity="0.2" />
+                        <path d="M100 120 Q200 100 300 120" stroke="white" stroke-width="3" fill="none" opacity="0.5" />
+                        <path d="M120 140 Q200 130 280 140" stroke="white" stroke-width="2" fill="none" opacity="0.4" />
+                        <path d="M130 160 Q200 155 270 160" stroke="white" stroke-width="2" fill="none" opacity="0.3" />
+                        <circle cx="180" cy="200" r="15" fill="url(#grad2)" />
+                        <circle cx="220" cy="200" r="15" fill="url(#grad2)" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Articles -->
+<section id="featured" class="featured-section">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Featured Articles</h2>
+            <p>Handpicked stories that inspire, educate, and entertain</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="featured-card">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI Future" class="featured-img">
+                    <div class="card-body">
+                        <span class="category-tag">Technology</span>
+                        <h3 class="card-title">The Future of AI: What to Expect in 2025</h3>
+                        <p class="card-text">Explore cutting-edge developments in artificial intelligence and how they'll reshape our world in the coming years.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="featured-card">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mindfulness" class="featured-img">
+                    <div class="card-body">
+                        <span class="category-tag">Lifestyle</span>
+                        <h3 class="card-title">10 Mindfulness Practices for a Better Life</h3>
+                        <p class="card-text">Discover simple yet powerful mindfulness techniques that can transform your daily routine and mental well-being.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="featured-card">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Startup" class="featured-img">
+                    <div class="card-body">
+                        <span class="category-tag">Business</span>
+                        <h3 class="card-title">Building a Startup: Lessons from the Trenches</h3>
+                        <p class="card-text">Real stories and practical advice from founders who've been through the startup journey and lived to tell the tale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
